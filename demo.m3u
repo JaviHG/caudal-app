@@ -1,0 +1,7 @@
+#EXTM3U
+#EXTINF:-1 tvg-name="NASA TV" group-title="Ciencia",NASA TV (dominio público)
+https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-HLS/master.m3u8
+#EXTINF:-1 tvg-name="DW English" group-title="Noticias",DW English (emisión oficial)
+https://dwamdstream102.akamaized.net/hls/live/2015525/dwstream102/index.m3u8
+#EXTINF:-1 tvg-name="Red Bull TV" group-title="Deporte",Red Bull TV (emisión oficial)
+https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
